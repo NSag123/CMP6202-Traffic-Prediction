@@ -121,7 +121,7 @@ Scikit-learn
 How to run the project 
 
 1.	Download or clone the repository 
-git  clone (github link)
+git  clone https://github.com/NSag123/CMP6202-Traffic-Prediction.git
 
 2.	install required libraries 
 pip install pandas numpty matplotlib seaborn skikit-learn
